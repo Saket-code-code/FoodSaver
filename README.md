@@ -10,7 +10,7 @@ FoodSaver connects nearby households that want to pass on surplus food. The Noid
 - HTTP-only, same-site session cookie; passwords hashed with bcrypt
 - Docker Compose for local PostgreSQL
 
-The app is a modular monolith. Multiple stateless API instances can sit behind a load balancer with a managed PostgreSQL service. Listing reservation uses one conditional database update, so concurrent claims cannot both succeed. Public listing responses omit the pickup address.
+The app is a modular monolith. It is stateless and stores data in PostgreSQL; reservation uses one conditional database update, so concurrent claims cannot both succeed. Public listing responses omit the pickup address. Start with one API replica: the current rate limiter is process-local. Before adding replicas, configure a shared edge rate limit or shared rate-limit store and size PostgreSQL pools across all replicas.
 
 ## Run locally
 

@@ -21,8 +21,10 @@
 - [ ] Public listing payload contains no exact address or account email
 - [ ] Run the Postgres concurrency integration test and confirm one success and one conflict
 - [ ] Run database integration suite in CI or against a dedicated local `_test` database; it was skipped in the current local run
+- [ ] Confirm the GitHub Actions `build` job passes with its PostgreSQL service after the repository is published
 - [ ] Unauthorized create/claim/complete requests are rejected
 - [ ] Expired listings do not appear as available
 - [ ] Production cookies are secure and session lifetime is documented
 - [ ] Backup restore, rollback, and service shutdown procedures are documented
 - [ ] No secrets, real user data, or local `.env` files are committed
+- [ ] Confirm Railway's app and database are in the same Singapore region, app uses the private database URL, and the published privacy notice identifies the hosting location

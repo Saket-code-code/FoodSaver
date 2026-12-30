@@ -19,7 +19,7 @@
 - `server/src/config.ts`: startup configuration validation
 - `server/src/db/pool.ts`: PostgreSQL pool
 - `server/src/db/schema.sql`: database tables, constraints, and indexes
-- `docs/`: project plan, architecture, and launch notes
+- `docs/`: project plan, architecture, India pilot scope, privacy draft, release checklist, and Railway operations runbook
 
 ## Commands
 
@@ -42,4 +42,5 @@
 - Never run schema changes against production without an explicit, reviewed release operation and a verified backup.
 - Keep credentials in environment configuration; never commit `.env` or user data.
 - Run integration tests only against a dedicated database whose name ends in `_test`.
+- Keep Railway deployment secrets out of GitHub Actions; CI receives only its disposable local PostgreSQL service.
 - Record the current behavior before changing an existing flow; review the focused diff and run typecheck/build before shipping.
