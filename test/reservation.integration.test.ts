@@ -20,7 +20,7 @@ test('a concurrent offer claim has exactly one winner and never returns the pick
 
   const giver = (await pool.query("INSERT INTO users (name,email,password_hash) VALUES ('Test Giver',$1,'unused') RETURNING id", [`giver-${randomUUID()}@example.test`])).rows[0].id as string;
   const recipients = await Promise.all([1, 2].map((n) => pool.query("INSERT INTO users (name,email,password_hash) VALUES ($1,$2,'unused') RETURNING id", [`Test Recipient ${n}`,`recipient-${randomUUID()}@example.test`])));
-  const listing = (await pool.query(`INSERT INTO listings (owner_id,title,description,category,quantity,unit,pickup_area,pickup_address,available_until) VALUES ($1,'Test bread','Fresh bread for integration test','Bakery',2,'loaves','Test neighborhood','Private test address',now()+interval '2 hours') RETURNING id`, [giver])).rows[0].id as string;
+  const listing = (await pool.query(`INSERT INTO listings (owner_id,title,description,category,quantity,unit,pickup_area,pickup_address,available_until) VALUES ($1,'Test pantry item','Sealed pantry item for integration test','Pantry',2,'packs','Test neighborhood','Private test address',now()+interval '2 hours') RETURNING id`, [giver])).rows[0].id as string;
 
   try {
     const claim = (userId: string) => pool!.query(`UPDATE listings SET status='reserved',reserved_by=$2,reserved_at=now(),updated_at=now() WHERE id=$1 AND owner_id<>$2 AND status='available' AND available_until>now() RETURNING id,pickup_address`, [listing,userId]);
