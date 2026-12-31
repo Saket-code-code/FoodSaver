@@ -6,7 +6,7 @@ Assessment date: 2026-12-31. The supplied live URL was opened and checked separa
 
 | Requirement | Status | Evidence and remaining work |
 |---|---|---|
-| Public GitHub repository with commit history and `AGENTS.md` | Partial | Local repository has three commits and `AGENTS.md`. Public repository and pushed history have not been verified. Create/push the public repository and confirm the branch and files are visible. |
+| Public GitHub repository with commit history and `AGENTS.md` | Partial | Local repository has four commits and `AGENTS.md`. Public repository and pushed history have not been verified. Confirm the Railway source repository, then push this local history to that repository or create/push the requested public repository. |
 | Codex Evidence Pack with lifecycle stages and models used | Partial | `EVIDENCE.md` maps Understand, Plan, Design, Build, Test, Debug, Review, and Automate. It still needs actual stage screenshots/notes and a verified CI run. The reasoning-effort setting was not exposed, so the pack must say that instead of inventing a value. |
 | Live URL or runnable release | Live URL verified | The supplied Railway URL renders the FoodSaver home page. `/api/health` returned `{"status":"ok"}`; `/api/listings` returned an empty list; unauthenticated `/api/auth/me` returned the expected sign-in error. This is a public smoke check, not an end-to-end product test. |
 
@@ -27,7 +27,7 @@ Assessment date: 2026-12-31. The supplied live URL was opened and checked separa
 - Health returns `ok`, indicating the API and its database query responded at check time.
 - The account endpoint rejects an anonymous request as expected.
 - No account was created and no email or pickup transaction was sent during this inspection.
-- The live revision could not be confirmed as the same as local revision `303ed90`.
+- The live revision could not be confirmed as the same as the current local revision.
 
 ## Release blockers and next evidence
 
