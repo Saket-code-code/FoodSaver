@@ -64,3 +64,4 @@ The project includes verified email and account recovery, an abuse-report and mo
 - [India pilot and data notes](docs/INDIA_LAUNCH.md)
 - [Operations runbook](docs/OPERATIONS.md)
 - [Privacy notice draft](docs/PRIVACY_NOTICE_DRAFT.md)
+- [Challenge requirements audit](docs/REQUIREMENTS_AUDIT.md)

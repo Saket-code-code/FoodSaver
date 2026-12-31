@@ -37,7 +37,7 @@ Help Noida households pass surplus whole produce and sealed, labelled pantry foo
 
 ## Challenge evidence
 
-Keep a dated `evidence/` folder (screenshots and short notes) covering: Understand (research and problem statement), Plan (scope and acceptance criteria), Design (architecture diagram), Build (implementation choices), Test (checks and findings), Debug (reproduced issue and resolution), Review (diff/security review), and Ship (release URL and operating notes). In the Codex Evidence Pack, record each model used, the stage it supported, and why that model/effort level was appropriate.
+Keep a dated `evidence/` folder (screenshots and short notes) covering: Understand (research and problem statement), Plan (scope and acceptance criteria), Design (architecture diagram), Build (implementation choices), Test (checks and findings), Debug (reproduced issue and resolution), Review (diff/security review), and Automate (CI, dependency updates, deployment/release path). Include the live URL and operating notes in the final Automate evidence. In the Codex Evidence Pack, record each model used, the stage it supported, and why that model/effort level was appropriate.
 
 ## Measures of impact
 

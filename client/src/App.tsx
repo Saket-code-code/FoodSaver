@@ -102,7 +102,7 @@ function App() {
         <div className="hero-content">
           <div className="eyebrow"><span className="live-dot" /> GOOD FOOD DESERVES ANOTHER TABLE</div>
           <h1>Share a little.<br /><em>Waste a lot less.</em></h1>
-          <p className="hero-copy">Extra bread from the bakery. A crate of garden tomatoes. Pass good food on to someone nearby.</p>
+          <p className="hero-copy">Garden tomatoes. A sealed pantry staple you won’t use. Pass good food on to someone nearby.</p>
           <div className="hero-actions"><button className="primary-button" onClick={() => document.getElementById('offers')?.scrollIntoView({ behavior: 'smooth' })}>Find food nearby <span>↗</span></button><button className="soft-button" onClick={() => user ? setOfferOpen(true) : (setAuthMode('register'), setAuthOpen(true))}>I have food to share</button></div>
           <div className="hero-note"><span>✳</span> Free to share. Pickups arranged directly between neighbors.</div>
         </div>
